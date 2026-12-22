@@ -1,0 +1,370 @@
+prompt_id,display_order,prompt_text,language,domain
+0,0,"Tarĩria mbica ino, hihi ũyũ nĩ mũrimũ ũrĩkũ?",kik,health
+1,1,Tarĩria mbica ĩno,kik,health
+2,2,Nĩrĩ rĩa mũico warwarĩte homa na nĩkĩĩ gĩacungĩrĩirie?,kik,health
+3,3,Ũyũ nĩ mũrimũ ũrĩkũ na ũcũngagĩrĩrio nĩkĩĩ?,kik,health
+4,4,"Tarĩria mbica ino, hihi ũyũ nĩ thĩna ũrĩkũ?",kik,health
+5,5,Nĩ mĩrimũ ĩrĩkũ andũ marwaraga mũno gĩcigo-inĩ kĩanyu?,kik,health
+6,6,Ũyũ nĩ mũrimũ ũrĩkũ na ũrehagwo nĩkĩĩ ?,kik,health
+7,7,Nĩkĩĩ gĩcũngagĩrĩria mũrimũ wa cukari?,kik,health
+8,8,Andũ arĩa mena mũrimũ wa cukari manyuaga ndawa irĩkũ kũhũrana na mũrimũ ũyũ?,kik,health
+9,9,Nĩ ĩrio ciĩ mũthemba ũrĩkũ andũ arĩa mena mũrimũ wa cukari marĩaga?,kik,health
+10,10,"Tarĩria mbica ino, hihi thĩna ũyũ ũrehagwo nĩkĩĩ?",kik,health
+11,11,Hihi nĩ ũhũthũ kũmenya mũndũ ena thĩna wa higo?,kik,health
+12,12,Rĩrĩra ũraturwo nĩ nda nĩ ũthiaga gwetha kĩhonia thibitarĩ kana wĩkaga atĩa?,kik,health
+13,13,Tarĩrĩa bata wa ũndũ ũyũ,kik,health
+14,14,Nĩ ũthiaga kuona ndagĩtari ona ũtarĩ mũrwaru nĩguo ũmenye ũhoro wĩgiĩ ũgima waku wa mwĩrĩ?,kik,health
+15,15,Ũyũ nĩ mũrimũ ũrĩkũ na ũcungagĩrĩrio nĩkĩĩ?,kik,health
+16,16,"Nĩkĩĩ gĩcungagĩrĩria thĩna wa matũ, mũndũ agakorwo ndaiguaga?",kik,health
+17,17,"Ndariri cia homa nĩ ũrĩkũ, na rĩrĩa warwarite homa waiguaga atĩa",kik,health
+18,18,Tubatiĩ gũthambia matũ atĩa nĩguo tũtigathũkie matũ maitũ?,kik,health
+19,19,Kũrĩa matunda kaingĩ gũteithagia mwĩrĩ na njĩra ĩrĩkũ?,kik,health
+20,20,Hihi ũyũ nĩ thĩna ũrĩkũ na urehagwo nikii?,kik,health
+21,21,Nĩ ũtigagĩrĩra nĩ wa nina mũigana wa ndawa irĩa waheo nĩ ndagĩtarĩ kũringana na thĩna kana mũrimũ ũrĩa winagwo?,kik,health
+22,22,Hĩhĩ nĩ ũrĩ waturwo nĩ nda na nĩkĩĩ gĩacungĩrĩirie thĩna ũcio?,kik,health
+23,23,Rĩrĩa ũrwarĩte homa wĩkaga atĩa kũhũrana na ndwari ĩno?,kik,health
+24,24,Nĩkĩĩ gĩtũmaga mũndũ akinye handũ ha kũrengwo kũgũrũ,kik,health
+25,25,Tarĩria mbica ĩno na nĩkĩĩ kĩrehaga ũndũ ũyũ?,kik,health
+26,26,Nĩ ndawa irĩkũ ũhũthĩraga rĩrĩa ũraturwo nĩ mũtwe?,kik,health
+27,27,Rĩrĩa wĩ mũrwaru ũtaragĩria ndagĩtarĩ atĩa nĩguo amenye thĩna ũrĩa winaguo?,kik,health
+28,28,Tarĩria mbica ĩno,kik,health
+29,29,Mũrimũ wa cukari ũrehagwo kana ũcungagĩrĩrio nĩkĩĩ?,kik,health
+30,30,Hihi thĩna wa kwaga iria rĩrĩa aciari magĩa ciana ũrehagwo nĩkĩĩ?,kik,health
+31,31,Hihi kũnyua thigara kũrehaga mathĩna marĩkũ harĩ mwĩrĩ?,kik,health
+32,32,Tarĩria mbica ino,kik,health
+33,33,Maĩ marĩ na ũteithio ũrĩkũ harĩ ũgia wa mwĩrĩ na nĩ maita maigana ũnyuaga maĩ harĩ mũthenya ?,kik,health
+34,34,Nĩ ndawa irĩkũ andũ mena mũrimũ wa gũteng'era thakame mahũthagĩra?,kik,health
+35,35,Hihi mũrimũ wa ngoro ũcungagĩrĩrio nĩkĩĩ?,kik,health
+36,36,Thĩna ũyũ ũcũngagĩrĩrio nĩkĩĩ,kik,health
+37,37,Nĩkĩĩ kĩrehaga mũrimũ wa kũhaica thakame?,kik,health
+38,38,Andũ arĩa makoragwo na mĩrĩ mĩnene makĩrĩa ya ũrĩa mũndũ abatiĩ magũmagĩrwo nĩ mathĩna marĩkũ?,kik,health
+39,39,Ũgwĩciria nĩ kĩ gĩcũngagĩrĩria kana gĩtũmaga mũndũ aturwo nĩ mũtwe?,kik,health
+40,40,Ũhũthĩri/ ũnyui wa bangi ũregaga mathĩna marĩkũ mwĩrĩ-inĩ?,kik,health
+41,41,Ndariri cia mũrimũ wa mũkingo nĩ irĩkũ?,kik,health
+42,42,Andũ arĩa mena mũrimũ wa mũkingo manyua ndawa mĩthemba ĩrĩkũ kũhũrana na mũrimũ ũyũ?,kik,health
+43,43,Hihi nĩkĩĩ gĩtumaga andũ arware kana magĩe na thĩna wa meciria?,kik,health
+44,44,Tarĩria mbica ĩno,kik,health
+45,45,Aciari mamenyaga atĩa ciana nini iria itangĩhota kwaria nĩ ndwaru?,kik,health
+46,46,Nĩ mĩrimũ ĩrĩku ciana nini irwaraga mũno?,kik,health
+47,47,Hihi ũyũ nĩ thĩna ũrĩkũ na ũcungagĩrĩrio nĩkĩĩ?,kik,health
+48,48,Mũrimũ wa kũharwo gatema ũcũngagĩrĩrio nĩkĩĩ?,kik,health
+49,49,Nĩ mathĩna marikũ ma ũgima wa mwĩrĩ aciari mageragera rĩrĩa mararera twana tũnini?,kik,health
+50,50,Ciana nini itarwagwo thibitarĩ kũhea njanjo irĩkũ nĩguo kũhũrana ma mĩrimũ?,kik,health
+51,51,"Tarĩria mbica ino, hihi andũ marigitagwo thĩna ũyũ atĩa",kik,health
+52,52,Nĩ maũndũ marĩkũ andũ arĩa mena thĩna wa meciria mataragwo mekage nĩguo kũhũrana na thĩna ũcio?,kik,health
+53,53,Andũ arĩa mena thena wa meciria mateithagio atĩa kũhũrana na thĩna wa meciria?,kik,health
+54,54,Ũyũ nĩ thĩna ũrĩkũ na ũcũngagĩrĩrio nĩkĩĩ,kik,health
+55,55,Nĩ ndawa irĩkũ cia kũrebia andu manyuaga mũno na nĩkĩĩ gĩtũmi?,kik,health
+56,56,HIhi ũnyui wa njohi nĩ ũrehaga mathĩna ma mwĩrĩ?,kik,health
+57,57,"Tarĩrĩa mbica ĩno, hihi ũndũ ũyũ ũrehagwo nĩkĩĩ?",kik,health
+58,58,Nĩ irio irĩkũ atumia arĩa mohete nda mabatiĩ kũria nĩguo imateithia kũgia na hinya?,kik,health
+59,59,Tarĩria mbica ĩno,kik,health
+60,60,Ũyũ nĩ thĩna ũrĩkũ na ũcũngagĩrĩrio nĩkĩĩ?,kik,health
+61,61,Nĩ mathĩna marĩkũ marehagwo na ũhũthĩri wa cukari mũingĩ irio-inĩ?,kik,health
+62,62,Hihi nĩkĩĩ gĩtũmaga mũndũ aturwo nĩ nda rĩrĩa arĩ na kahinda ka mweri?,kik,health
+63,63,"Andũ mekaga atĩa kũmenya kana hihi nĩ mohete nda, na undũ ũcio ũrĩ na ũteithio ũrĩkũ?",kik,health
+64,64,"Tarĩria mbica ĩno, hihi andũ arĩa maciaragwo mahana ũũ nĩ makoragwo na mathĩna omothe?",kik,health
+65,65,Nĩ irio irĩkũ tũbatiĩ kũrĩa nĩguo kuongerera thakame mwĩrĩ-inĩ?,kik,health
+66,66,Mũrimũ wa kũimba magũrũ ũrehagwo nĩkĩĩ?,kik,health
+67,67,Ũyũy nĩ thĩna ũrĩku na urehagwo nĩkĩĩ?,kik,health
+68,68,Hihi nĩkĩĩ gĩtũmaga mũndũ aturwo nĩ maitho?,kik,health
+69,69,Atumia arĩa mohete nda mabatie gũthie thibitarĩ maita maigana na nĩkĩĩ?,kik,health
+70,70,Nĩ mathĩna marĩkũ atumia mageragĩra arĩa mohete nda?,kik,health
+71,71,Ũyũ nĩ thĩna ũrĩkũ na ũrehagwo nĩkĩĩ?,kik,health
+72,72,"Hihi nĩ ũthaiaga kuona ndagĩtarĩ wa magego, na bata wa ũndũ ũyũ nĩ ũrĩkũ?",kik,health
+73,73,Tarĩria mbica ĩno,kik,health
+74,74,Rĩrĩa mũndũ araturwo nĩ igego ekaga atĩa kũhũrana na thĩna ũcio?,kik,health
+75,75,"Hihi nĩ wega kuongerera irio cumbi mwĩthĩ, na nĩ mathĩna marĩkũ marehagwo nĩ kũrĩa cumbĩ mwĩthĩ?",kik,health
+76,76,Nĩ mathĩna marĩkũ aciari mageragĩra rĩrĩa marongithia ciana ciao,kik,health
+77,77,Hihi nĩkĩĩ gĩcungagĩrĩria mũndũ kũregwo gwoko?,kik,health
+78,78,Hihi thĩna wa kũnunuha kana kura thakame na maniũrũ urehagwo nĩkĩĩ?,kik,health
+79,79,Hihi nĩ makinya marĩkũ andũ magĩrĩirwo nĩ kuoya nĩguo kũhũrana na mũrimu wa kũharwo gatema?,kik,health
+80,80,Hihi ũyũ nĩ mũrimũ ũrĩkũ na ũrehagwo nĩkĩĩ?,kik,health
+81,81,Hihi mũndũ ekaga atĩa rĩrĩa aranunuha/ araura thakame na maniũrũ kũhũrana na ũndũ ũyũ?,kik,health
+82,82,Nĩ mathĩna marĩkũ marehagwo ni kwaga kũigania toro,kik,health
+83,83,"Tarĩria mbica ĩno, hihi ũyũ nĩ thĩna ũrĩkũ?",kik,health
+84,84,Nĩ mathĩna marĩkũ marehagwo nĩ mũndũ kũnyua njohi atarĩte irio?,kik,health
+85,85,Hihi thĩna wa gũturwo nĩ maitho ũrehagwo nĩkĩĩ?,kik,health
+86,86,Ũyũ nĩ thĩna ũrĩkũ na rĩrĩa mũndũ agĩa na thĩna ũyũ ekagwo atĩa?,kik,health
+87,87,Hihi mathĩna ma aranjĩ marehagwo nĩkĩĩ na mangĩgirĩrĩo atĩa?,kik,health
+88,88,"Tarĩria mbica ĩno, hihi ũndũ ũyũ ũrĩ na bata ũrĩkũ harĩ ũgima mwega wa mwĩrĩ wa ciana?",kik,health
+89,89,"Hihi nĩkĩĩ gĩtũmaga andũ marĩa irio makarũngũrĩrwo, na thĩna ũyũ ũngĩhũranwo naguo atĩa?",kik,health
+90,90,Hihi mathĩna ma aranjĩ marehagwo nĩkĩĩ na mangĩgirĩrĩo atĩa?,kik,health
+91,91,Andũ mabatiĩ gwĩka atĩa rĩrĩa kwagĩa na mũtino nĩguo kũhonokia mĩoyo ya andũ?,kik,health
+92,92,Hihi nĩ mĩrimũ ĩrĩkũ ya kanja/kanca andũ mararwara mũno ihinda rĩrĩ?,kik,health
+93,93,Hihi nĩ makinya marĩkũ tũbatiĩ kuoya nĩguo kũhũrana na mĩrimũ ya kanja/ kanca?,kik,health
+94,94,Hihi nĩkĩĩ gĩtũmi kĩa mĩrimũ ya kanja/ kanca kuongerereka na gĩkĩro kĩnene?,kik,health
+95,95,Tũbatiĩ kũrĩa irio ĩrĩkũ nĩguo tũkorwo na ũgima mwega wa mwĩrĩ?,kik,health
+96,96,"Tarĩria mbica ino, hihi ũyũ nĩ thĩna ũrĩkũ?",kik,health
+97,97,Hihi nĩkĩĩ gĩtũmaga mũndũ aigue kwegetha na ũndũ ũyũ ũhũranagwo naguo atĩa?,kik,health
+98,98,Hihi thĩna wa kũira ngoro ũcũngagĩrĩrio nĩkĩĩ?,kik,health
+99,99,Tarĩria mbica ino,kik,health
+100,100,Hihi kũrĩa irio cina vitameni nyingĩ irĩ na ũteithio ũrĩkũ harĩ ũgima mwega wa mwĩrĩ?,kik,health
+101,101,hihi wendete irio cia kũrugĩrwo mũciĩ kana cia mĩkawa-inĩ na nĩkĩĩ gĩtũmi?,kik,health
+102,102,Nĩ mĩrimũ ĩrĩkũ yumanaga na mĩrĩre ya irio iria tũrĩaga o mũthenya?,kik,health
+103,103,"Tarĩria mbica ĩno, ũndũ ũyũ umanaga na kĩĩ?",kik,health
+104,104,Nĩ makinya marĩkũ tũbatiĩ kuoya nĩguo kũhũrana na mĩrimu ĩrĩa yunaga na mĩrĩre ya irio cia mĩthemba ngũrani?,kik,health
+105,105,Hihi nĩkĩĩ gĩcungagĩrĩria mũrimu wa mahũri?,kik,health
+106,106,HIhi nĩ mĩrimũ ĩrĩkũ irehaga thĩna wa kĩremwo nĩ kũhihia?,kik,health
+107,107,Nĩ mathĩna marĩkũ moimanaga na kũrĩa irio cina maguta maingĩ?,kik,health
+108,108,Hihi gũtuurwo nĩ mũtwe nĩ kũrĩ gwatuma wage toro kana gũkahutia ũruti wa wĩra waku?,kik,health
+109,109,Nĩ maũndũ marĩkũ macũngagĩrĩria harĩ matua ma ndawa cia gũbanga ũciari?,kik,health
+110,110,Hihi mawĩtĩkio ma ũndũire nĩ mahutagia kuoha nda kana mĩtugo ya kũgĩa mwana?,kik,health
+111,111,Rĩrĩa ũraturwo nĩũndũ wa thĩna ũrĩa ũrehanaga na kahinda ka mweri wĩkaga atĩa?,kik,health
+112,112,Nĩ ũmenyereru ũrĩkũ aciari mabatiĩ kũgĩa naguo kaingĩ thutha wa kũgĩa mwana?,kik,health
+113,113,Nĩ ndawa irĩkũ kaingĩ andũ mahũthagĩra rĩrĩa mena thĩna o wothe?,kik,health
+114,114,Nĩ mathĩna marĩkũ ma mĩrĩĩre mahutagia ciana cia thĩ wa mĩaka ĩtano?,kik,health
+115,115,Nĩ mĩrimũ ĩrĩkũ ciana nini iraragwa thutha wa thikũ nini ciaciarwo?,kik,health
+116,116,Hihi nĩ moritũ marĩkũ mũndũ wohete nda kana kũgĩa mwana akoragwo namo?,kik,health
+117,117,Nĩ mogarũrũku marĩkũ ma kĩmwĩrĩ wonaga hĩndĩ ya kahinda ka mweri?,kik,health
+118,118,Nĩ itũmi irĩkũ citũmaga aciari macerithĩrie kana kwaga gũthecithia ciana cindano?,kik,health
+119,119,Nĩ ndawa cia kũrebya irĩkũ kaingĩ ihũthagĩrwo gĩcigo-inĩ gĩaku?,kik,health
+120,120,Rũrĩrĩ rwaku ruonaga atĩa andũ mena mathĩna ma meciria?,kik,health
+121,121,Hihi ũhũthĩri wa ndawa cia kũrebya ũhutagia atĩa bamĩrĩ?,kik,health
+122,122,Hihi ũhũthĩri wa ndawa cia kũrebya ũhutagia wĩra kana gĩthomo na njĩra ĩrĩkũ?,kik,health
+123,123,Nĩ moritũ marĩkũ aheani a ũtungata mathibitarĩ-inĩ mageragĩra?,kik,health
+124,124,Nĩ mĩrimũ ĩrĩkũ kaingĩ ĩgũmagĩra andũ akũrũ?,kik,health
+125,125,Nĩ mĩhĩnga ĩrĩkũ ĩgiragia andũ akũrũ kumana na gũcaria ũrigiti thibitarĩ-inĩ?,kik,health
+126,126,Ũthĩni/wagi ũcũngagĩrĩria andũ kũremwo kũrora ũgima wao wa mwĩrĩ na njĩra ĩrĩkũ?,kik,health
+127,127,Hihi mũrimũ wa mũkingo ũcungagĩrĩrio nĩkĩĩ?,kik,health
+128,128,Atunia arĩa mohete nda marĩa tĩri nikĩĩ na ũndũ ũyũ ũngĩthemwo naguo atĩa?,kik,health
+129,129,Nĩ mĩrimũ ĩrĩkũ ya kanca andũ mararwara mũno kwa ihinda rĩrĩ na nĩkĩĩ gĩtũmi kĩa mĩrimũ ĩno?,kik,health
+130,130,Mĩrimũ ya kanca ĩrigitwo atĩa?,kik,health
+131,131,Hihi ndariri na kĩonania kĩa mũrimu wa mũkingo nĩkĩĩ?,kik,health
+132,132,Hihi nĩ mĩrimũ ĩrĩkũ ĩgwatanagio rĩrĩa andũ makwonana kĩmwĩrĩ na ĩrgitagwo atĩa?,kik,health
+133,133,Hihi nĩ ndawa arĩkũ andũ arĩa marĩ na mũrimũ wa mũkingo manyuaga na inyuagwo nĩkĩĩ?,kik,health
+134,134,Hihi nĩ mĩrimũ ĩrĩkũ ĩtũmaga andũ mage thakame mwĩrĩ-inĩ?,kik,health
+135,135,Ndawa ya brufeni ũhũthagĩrwo nĩ andũ nĩkĩĩ na ĩrĩ na ũteithio ũrĩkũ?,kik,health
+136,136,Nĩ ndawa mĩthemba ĩrĩkũ andũ mahũthagĩra nĩguo kũnyihanyihia ruo?,kik,health
+137,137,Nĩ mĩrimũ ĩrĩkũ ĩrehagwo nĩ mĩrĩre mĩũru ya irio?,kik,health
+138,138,Nĩkĩĩ gĩtumaga andũ makorwo na thĩna wa gũturwo nĩ mahĩndĩ na thĩna ũyũ ũrigitagwo atĩa?,kik,health
+139,139,Andũ macagũraga gũthiĩ kiriniki cia mũndũ kĩũmbe kana cia mũingĩ? Nĩkĩ?,kik,health
+140,140,Nĩ ndwari ĩrĩkũ ĩhutagia andũ kaingĩ rũrĩrĩ-inĩ rwaku? Erethera gĩtũmi?,kik,health
+141,141,Nĩ ndwari irĩkũ cihutagia ciana cia mĩaka ĩtano gũthiĩ thĩ kaingĩ na nĩkĩ?,kik,health
+142,142,Nĩ wonete ndwari njerũ mĩaka ya ica ikuhĩ na ũgwĩciria ĩrarehwo nĩkĩ?,kik,health
+143,143,Bata wa gũbuataga mawatho marĩa ũheetwo nĩ ndagĩtarĩ wĩgiĩ ũgima wa mwĩrĩ nĩ ũrĩkũ?,kik,health
+144,144,Nĩ mĩthemba ĩrĩkũ ya ndawa cia mĩtĩ andũ mahũthagĩra rĩrĩa marwara?,kik,health
+145,145,Nĩkĩĩ gĩtũmaga andũ magũre ndawa matonete ndagĩtarĩ?,kik,health
+146,146,Nĩ kĩ andũ mekaga kaingĩ rĩrĩa mũrimũ wanjia?,kik,health
+147,147,Andũ metĩkĩtie nĩ kĩ kĩrehaga ndwari kaingĩ gũkũ?,kik,health
+148,148,Nĩ njĩra irĩkũ cia ũkuui andũ mahũthagĩra gũkinya ceceni ya ũrigitani?,kik,health
+149,149,Nĩ ũgwĩciria ndari cia kanca nĩ cirongerereka rũrĩrĩ-inĩ rwaku? Nĩkĩ?,kik,health
+150,150,Nĩ mawatho marĩkũ mangĩambatĩria kũgirĩrĩria na ũtungata wa kanca?,kik,health
+151,151,Nĩ atĩa ũngĩkwo nĩguo kwambatĩria gũthundũrwo gwa kanca tene?,kik,health
+152,152,Nĩ mawĩtĩkio marĩkũ ma maheni megiĩ kanca makoragwo kuo rũrĩrĩ-inĩ rwaku?,kik,health
+153,153,Nĩ itemi rĩrĩkũ aruti a wĩra a ũgima wa mwĩrĩ mathaka harĩ mathomo ma kanca?,kik,health
+154,154,Nĩ motungata marĩkũ ma kũnyitĩrĩrĩrwo makoragwo ho kũrĩ andũ matũũraga na kanca?,kik,health
+155,155,Nĩ moritũ marĩkũ ma kĩmbeca arwaru a kanca macemanagia namo?,kik,health
+156,156,Nĩ mĩthemba ĩrĩkũ ya ũrigitani arwaru a kanca kaingĩ macaragia mbere?,kik,health
+157,157,Nĩ atĩa bamĩrĩ cinyitagĩrĩra andũ marĩ na kanca?,kik,health
+158,158,Andũ nĩ metĩkĩtie atĩ mũrimũ wa kanca hĩndĩ ciothe ũcũngagĩrĩria gĩkuũ? Nĩkĩ?,kik,health
+159,159,Nĩ itemi irĩkũ honge citarĩ cia gĩthirikari kana ngurubu cia rũrĩrĩ cithakaga harĩ gũteithĩrĩria arũaru a mũkingo?,kik,health
+160,160,Rũrĩrĩ rũtungataga atĩa andũ mena mũrimũ wa TB?,kik,health
+161,161,Nĩ moritũ marĩkũ aciari a atumia mageragĩra rĩrĩa marakinyĩra ũtungata wa ũgima wa mwĩrĩ?,kik,health
+162,162,Nĩ atĩa andũ a hakuhĩ manyitagĩrĩra andũ arwaru?,kik,health
+163,163,Nĩkĩ kĩgiragĩrĩria andũ gũtũũra mĩtũrĩre ĩrĩ na ũgima mwega wa mwĩrĩ?,kik,health
+164,164,Nĩ ũteithio ũrĩkũ rũrĩrĩ rũrabatara nĩguo kwambatĩria ũgima wa mwĩrĩ?,kik,health
+165,165,Nĩ mogarũrũku marĩkũ mangĩtũma rũrĩrĩ rũkorwo na ũgima mwega wa mwĩrĩ?,kik,health
+166,166,Nĩ ũgwĩciria mĩtangĩko nĩ ĩrehaga thĩna wa ruo rwa mũgongo?,kik,health
+167,167,"Mũndũ abatiĩ kuoya kahinda ga kũhurũka nĩũndũ wa ũgima wake wa mwĩrĩ, ũndũ ũyũ wĩna bata ũrĩkũ?",kik,health
+168,168,Nĩ ũgwĩciria ũrĩa kana harĩa mũndũ akomaga nĩ hoyaga itemi harĩ gũkorwo na thĩna wa mũgongo? Taarĩria.,kik,health
+169,169,Nĩ njĩra irĩkũ cia kũnogora mahĩndĩ mũndũ abatiĩ gwĩka kũnyihia thĩna wa mũgongo?,kik,health
+170,170,Hihi thĩna wa mũgongo ũngĩhutia atĩa wĩra ũrĩa mũndũ araruta?,kik,health
+171,171,Hihi nĩkĩ gĩtũmaga andũ magacererwo gũcaria ũrigiti wa ruo rwa mũgongo?,kik,health
+172,172,Nĩkĩ kĩgiragia andũ kumana na gũcaria ũrigiti wa ruo rwa mũgongo?,kik,health
+173,173,Nĩkĩ gĩtũma andũ macagũrekwaga gũthiĩ thibitarĩ makahonera mĩciĩ?,kik,health
+174,174,Nĩkĩ kĩngĩkwo nĩgetha andũ mahote kuona ũtungata wa kũrigitwo mũgongo na thogora mũnini?,kik,health
+175,175,Hihi andũ akũrũ nĩ mageragira ruo rwa mũgongo mũno? ũgwĩciria gĩtũmi nĩ kĩrĩkũ?,kik,health
+176,176,Nĩ kĩ kĩrehaga mĩtangĩko ya meciria thĩiniĩ wa mũtũrĩre waku wa o mũthenya?,kik,health
+177,177,"Hihi ngi na tũtambi nĩ cirehaga mathĩna ma ũgima wa mwĩrĩ, hihi nĩ mathĩna ta marĩkũ?",kik,health
+178,178,Nĩkĩ ũngĩciria gĩtũmaga atumia magĩe na ruo rwa mũgongo hĩndũ ya kahinda kao ka mweri?,kik,health
+179,179,Nĩkĩ kĩngĩtũma mũndũ mwĩthĩ agĩe na ruo rwa mũgongo?,kik,health
+180,180,Hihi ũritũ wa ihu nĩ wongagĩrĩra ruo rwa mũgongo kũrĩ atumia? Erethera.,kik,health
+181,181,Hihi nĩ maúndú marĩkú mangĩtúma múndúrúme aage úhoti wa kúgĩa ciana?,kik,health
+182,182,Nĩ maũndũ marĩkũ mũndũ atabatiĩ nĩ gwĩka nĩguo kũgirĩrĩria thĩna wa higo?,kik,health
+183,183,Thĩna wa higo ũrehagwo nĩ kĩ na ndariri ciaguo nĩ ĩrĩkũ?,kik,health
+184,184,Mũndũ angĩka atĩa kũnina thĩna wa ironda cia nda?,kik,health
+185,185,Ironda cia nda irehagwo nĩ kĩ?,kik,health
+186,186,Hihi andũ arĩa mena thĩna wa higo maheagwo ũrigitani na ndawa irĩkũ?,kik,health
+187,187,Nĩ irio irĩkũ mũndũ atabatiĩ kũrĩa rĩrĩa arĩa na thĩna wa ironda cia nda?,kik,health
+188,188,Mũrimũ wa mũhare ũrehaga kana ũcũngarĩrio nĩkĩĩ na hihi ũrigitwo atĩa?,kik,health
+189,189,Nĩkĩĩ gĩtũmaga mũndũ agĩe na thĩna wa irio kwaga gũthĩĩka?,kik,health
+190,190,Nĩkĩ gĩtũmaga mũndũ agĩe na ngaaĩ?,kik,health
+191,191,Thĩna wa ngaaĩ ũngĩrigitwo atĩa?,kik,health
+192,192,Nĩ maũndũ marĩkũ tũbatiĩ gwĩka nĩguo gwĩthema na mũrimu wa mũhare,kik,health
+193,193,Hihi thirikari nĩ ĩraruta wĩra wayo harĩ kwagĩrithia rũhonge rwa ũgima wa mwĩrĩ?,kik,health
+194,194,Taarĩria njĩra itiganĩte cia kũnyihia ũritũ mũingĩ mwĩrĩ-inĩ.,kik,health
+195,195,Nĩ njĩrĩ ĩrĩkũ andũ magwatanagia nacio mũrimu wa Corona?,kik,health
+196,196,"Nĩ mĩrimũ ĩrĩkũ yanarwaro bũrũri-inĩ na njĩra nene na ĩgĩtuma gũkorwo na wagagu mũingĩ, hihi yarigitagwo atĩa?",kik,health
+197,197,Hihi mũrimũ wa corona ũrigitagwo kana warĩgitagwo atĩa?,kik,health
+198,198,Mũrimũ wa corona wethemagwo atĩa nĩguo ndũkagatanio?,kik,health
+199,199,Hihi bata wa kũhũrwo mbica cia X-ray nĩ ũrĩkũ rĩrĩa mũndũ emũrwaru?,kik,health
+200,200,Hihi nĩ ũgwĩciria kũrĩ na gĩthomo kĩiganu kĩĩgie njĩra cia kũmenyerera mĩrimũ ya kanca na nĩ ũndũ ũrĩkũ andũ moĩ wĩgiĩ mĩrimũ ya kanca?,kik,health
+201,201,Nĩ irio irĩkũ mũndũ abatiĩ nĩ gwĩthema nĩguo kũmenyerera mathĩna marĩa maumanaga na nda?,kik,health
+202,202,Mĩrimũ ya ngoro ĩrigitagwo na njĩrĩ ĩrĩkũ?,kik,health
+203,203,Bata wa kũmenya ũgima wa mwĩrĩ wa mwendwa waku mũtanahikania nĩ ũrĩkũ?,kik,health
+204,204,Nĩ mĩrimũ ĩrĩkũ andũ mangĩgĩa rĩrĩa monana kĩmwĩrĩ hatarĩ kwĩmenyerera?,kik,health
+205,205,Andũ marutaga ũhoro wĩgiĩ ũgima wa mwĩrĩ kũ na ũrĩ na ũteithio ũrĩkũ?,kik,health
+206,206,Hihi andũ nĩ mathikagĩrĩria ũtaaro kuuma kũrĩ aruti a wĩra a ũgima wa mwĩrĩ na hihi magaga kũrũmĩrĩra nĩkĩĩ?,kik,health
+207,207,Hihi aciari monaga ũtaaro ta ũrĩkũ wa ũgima wa mwĩrĩ thutha wa kũgĩa ciana?,kik,health
+208,208,Nĩ njanjo arĩkũ ciana iheagwo na bata wa ciana kũheo njanjo nĩ ũrĩkũ?,kik,health
+209,209,Bata wa gũthambagia indo cia kũruga wega nĩ ũrĩkũ harĩ ũgima wa mwĩrĩ?,kik,health
+210,210,Wĩkaga atĩa kũnyihia mĩtangĩko ya meciria?,kik,health
+211,211,Mũrimũ wa TB ũcũngagĩrĩrio kana ũrehagwo nĩkĩĩ?,kik,health
+212,212,Rwagĩ rũrehaga mĩrimũ ĩrĩkũ na ũngĩmĩrigita atĩa?,kik,health
+213,213,Taarĩria njĩra itiganĩte cia kũhũrana na rwagi mũciĩ-inĩ.,kik,health
+214,214,Hihi nĩ kũrĩ mĩrimũ yũkaga hĩndĩ ya mbura? Nĩ ĩrĩkũ?,kik,health
+215,215,Nĩ mĩhĩnga ĩrĩkũ ĩkoragwo ho hĩndĩ ya gĩthomo kĩa ũgima wa kuonana kĩmwĩrĩ harĩ andũ ethĩ?,kik,health
+216,216,Nĩ mĩrimũ ĩrĩkũ kaingĩ ĩtũmaga mũndũ akorwo na ũrugarĩ mũingĩ gũkĩra gĩkĩro mwĩrĩ-inĩ na ĩcungagĩrĩrio nĩkĩĩ?,kik,health
+217,217,Hihi thĩna wa kũharwo umanaga nakĩĩ na ũrigitagwo atĩa?,kik,health
+218,218,"Nĩkĩ gĩtũmaga ndagitarĩ mauge ciana citikaheo irio mbere ya cikinyĩtie mĩeri ĩtandatũ, na hihi andũ makĩrũkaga watho ũyũ nĩkĩĩ?",kik,health
+219,219,Ciana cibatĩ kuongithio kwa ihinda rĩigana atĩa na nĩkĩ?,kik,health
+220,220,Mũrimũ wa kanca ya nyondo ũrehagwo nĩkĩĩ ?,kik,health
+221,221,Hihi andũ arĩa marwarĩte mũrimũ wa kanca ya nyondo maheagwo ndawa na ũrigitani ũrĩkũ?,kik,health
+222,222,Hihi ndariri cia mũrimũ wa kũharwo gatema nĩ irĩkũ?,kik,health
+223,223,Andũ marĩ na ũtaũku ũrĩkũ wĩgiĩ motungata ma gũcekwo mĩrimũ ya kanca?,kik,health
+224,224,"Na woni waku rĩ, ĩ hihi ũhũthĩri wa thigara na njohi nĩ ũcũngagĩrĩria na kanca na njĩra o yothe?",kik,health
+225,225,Nĩ mĩtugo ĩrĩkũ ya mĩikarĩre andũ metĩkĩtie nĩ ĩ rehaga kanca?,kik,health
+226,226,Hihi nĩ makinya marĩkũ mangĩoywo kũnyihia kũgwatanio kwa mũrimũ wa mũkingo?,kik,health
+227,227,Nĩ mĩrĩmũ ĩrĩkũ ya kanca andũ metĩkĩtie ihutagia atumia mũno?,kik,health
+228,228,Erethera ũrĩa ũrigitani wa kanca ũhutagia mĩtũrĩre ya o mũthenya ya arwaru na bamĩrĩ ciao?,kik,health
+229,229,Kambĩini cia kũmenyithania ũhoro wĩgiĩ kanca cirĩ na ũteithio ũrĩkũ?,kik,health
+230,230,Nĩ ithimi irĩkũ mũndũ etagio rĩrĩa athiĩ thibitarĩ agĩturwo nĩ nda?,kik,health
+231,231,Nĩkĩĩ kĩngĩtũma mũndũ omĩrwo nĩ kĩoro?,kik,health
+232,232,Hihi nĩkĩĩ gĩtũmaga mũndũ akorwo na thĩna wa kũhiũha mwĩrĩ na gũthigina mũno?,kik,health
+233,233,Nĩkĩĩ kĩngĩtũma mũndũ athĩnjwo mũtwe?,kik,health
+234,234,Hihi andũ arĩa makoragwo na thĩna wa meciria mahũthagĩra ndawa irĩkũ na ikoragow na ũteithio ũrĩkũ?,kik,health
+235,235,Thĩna wa kũmagara iromo ũcungagĩrĩrio nĩkĩĩ na ũngĩhũranwo naguo atĩa?,kik,health
+236,236,Nĩ mathĩna marĩkũ mũndũ angĩgĩa rĩrĩa aga gũthecwo njanjo ya polio?,kik,health
+237,237,"hihi ciana itwaragwo igathecwo cindano cirĩ nini nĩkĩĩ, na hihi ũndũ ũcio ũrĩ na ũteithio harĩ mwana?",kik,health
+238,238,Hihi mĩrimũ ya tetenathi ĩrehagwo nĩkĩĩ?,kik,health
+239,239,mĩrimũ ya tetenathi ĩrigitagwo atĩa?,kik,health
+240,240,Hihi mũndũ angĩrigitwo atĩa thĩna wa higo?,kik,health
+241,241,Higo irutaga wĩra ũrĩkũ mwĩrĩ-inĩ wa mũndũ?,kik,health
+242,242,Hihi thĩna wa gwithiĩra kahinda kanini kana kanene harĩ mũndũ mũgima ũrehagwo nĩkĩĩ?,kik,health
+243,243,Bata wa kũheo njanjo mbere ya thabarĩ rĩngĩ cia mabũrũri ma nanja nĩ ũrĩkũ?,kik,health
+244,244,Kũnyua ndawa cia mĩnyoo kũrĩ bata ũrĩkũ na mũndũ abatiĩ kũnyua thutha kahinda kaigana atĩa?,kik,health
+245,245,Hihi andũ arĩa marĩ na thĩna wa ironda cia nda marigitagwo atĩa?,kik,health
+246,246,hihi nĩ mĩrimũ ĩrĩkũ ĩtũmaga andũ magĩe na ironda cia magũrũ?,kik,health
+247,247,Nĩ maũndũ marĩkũ mangĩcũngĩrĩria mwana kana nyina gũkua hĩndĩ ya kũgĩa mwana?,kik,health
+248,248,Bata wa mũtumia kũhũrwo mbica rĩrĩa arĩ na ũritũ wa mwana nĩ ũrĩkũ?,kik,health
+249,249,Hihi mũndũ ongagĩrĩrwo thakame rĩrĩa athiĩ thibitari nĩkĩĩ na ũndũ ucio ũrĩ na bata ũrĩkũ?,kik,health
+250,250,Hihi nĩkĩĩ gĩtũmaga atumia manyitwo nĩ ruo hĩndĩ ya kũgĩa mwana?,kik,health
+251,251,Nĩ mathĩna marĩkũ matumaga mwana aciarwo ihinda rĩtakinyĩte?,kik,health
+252,252,Nĩkĩĩ gĩtũmaga nda mũndũ rĩrĩa e mũritũ yume?,kik,health
+253,253,Nĩkĩĩ gĩtũmaga mũndũ athũkĩrwo nĩ mĩthemba ĩmwe ya irio?,kik,health
+254,254,Hihi nĩ ndawa irĩkũ andũ manyuaga nginyĩ rĩu ithondeketwo kũma kũrĩ mĩtĩ ya kĩũndũire?,kik,health
+255,255,Magego marĩa maumĩte nja mangĩthondekwo atĩa na ũndũ ũyũ ũcũngagĩrĩrio nĩkĩĩ?,kik,health
+256,256,Hihi ũgwĩciria nĩkĩĩ gĩtũmaga andũ matigathiĩ thibitarĩ rĩrĩa marĩ arwaru?,kik,health
+257,257,Ndagĩtarĩ abatiĩ gũkorwo na gĩthomo kĩrĩkũ nĩguo akorwo na ũhoti wa kũrigitana arwaru gũkũ bũrũri-inĩ?,kik,health
+258,258,Hihi nĩ mĩrimũ ĩrĩkũ andũ marwaraga ya njĩra cia ũciari?,kik,health
+259,259,Ironda cia kũhĩa nĩ mwaki irigitagwo atĩa?,kik,health
+260,260,Hihi ihũha rĩcungagĩrĩrio nĩkĩĩ na ririgitagwo atĩa?,kik,health
+261,261,Nĩkĩĩ gĩtũmaga ciana iciarwo irĩ na mawathe?,kik,health
+262,262,Nĩ ithimi irĩkũ mũndũ abatiĩ gũtigĩrĩra nĩ athimwo o mwaka nĩguo wa ũgima wa mwĩrĩ? na ũndũ ũyũ wĩ na bata ũrĩkũ?,kik,health
+263,263,Hihi thĩna wa gũturwo nĩ maitho ũcũngagĩrĩrio nĩkĩĩ na ũngĩrigitwo atĩa?,kik,health
+264,264,Hihi thĩna wa atumia kana airĩtu kwaga kuona kahinda ka mweri ũcungagĩrĩrio nĩkĩĩ?,kik,health
+265,265,Thĩna wa kũra mũno rĩrĩa mũtumia araheo mwana ũrehagwo nĩkĩĩ na ũcungagĩrĩria mathĩna marĩkũ?,kik,health
+266,266,Hihi ũhũthĩri wa ndawa cia kubanga ũciari nĩ irehaga mathĩna mwĩrĩ-inĩ?,kik,health
+267,267,Nĩ njĩrĩ irĩkũ andũ mahũthagĩra gũbanga ũciari?,kik,health
+268,268,Hihi ũgwĩciria njĩra cia kĩrĩũ na cia tene cia gũbanga ũciari iri na ũmũthio kana ũgwati owothe?,kik,health
+269,269,Hihi nĩ mogarũrũkũ marĩkũ atũmia moha nda macemanagia namo?,kik,health
+270,270,Hihi nĩ irio irkũ mũndũ wohete nda atabatiĩ kũrĩa na nĩkĩĩ?,kik,health
+271,271,HIhi nĩ mathĩna marĩkũ andũ arĩa mena mathĩna ma meciria mageragĩra ?,kik,health
+272,272,Nĩ ndawa irĩkũ andũ a mũrimũ wa asima manyuaga kũhũrana na mũrimũ ũyũ na imateithagia atĩa?,kik,health
+273,273,Gukoma toro mũiganu kurĩ na bata ũrĩkũ harĩ ũgima wa mwĩrĩ?,kik,health
+274,274,Thĩna wa ini kũgũa nda umanaga na kĩĩ na nĩ ũrĩ kĩhonia kana ũngĩrigitwo atĩa?,kik,health
+275,275,"Hihi nĩ wega kũruta nda harĩ atumia/ airĩtu arĩa mohete nda, hihi ndũ ũyũ ũcungagĩrĩria mathĩna marĩkũ?",kik,health
+276,276,Thĩna wa mũtumia kwaga ũhoti wa kũgĩa ciana ũcũngagĩrĩrio nĩkĩĩ?,kik,health
+277,277,Múrimú wa gíthúkú úrehagwo ní kíí?,kik,health
+278,278,Mũrimũ wa malaria ũrehagwo nĩkĩĩ na hihi ũrigitagwo atĩa?,kik,health
+279,279,gwati wa kũhingĩrĩa mathugumo nĩ ũrĩkũ na ũngĩrehe mathĩna mĩrĩkũ mwĩrĩ-inĩ?,kik,health
+280,280,Hihi nĩ thĩna ũrĩkũ ũngĩtuma mũndũ kũigua ruo rĩrĩa arathiĩ kahinda kanini?,kik,health
+281,281,HIhi thĩna wa kaganda na gũturwo nĩ magũrũ gũcungagĩrĩrio nĩkĩĩ na kũngĩtangĩkĩrwo atĩa?,kik,health
+282,282,Tarĩria ciĩga ithano cia mwĩri iria irarwaga mĩrimũ ĩngĩoneka na maitho?,kik,health
+283,283,Bata wa mũnyiginyigi wa mũgongo nĩ ũrikũ na hihi nakũrĩ mĩrimũ ĩgũmagĩra mũndũ ĩgiĩ mũnyiginyigi?,kik,health
+284,284,Hihi nĩ mathĩna marĩkũ mokaga rĩrĩa mũtumia akinya menopũsi?,kik,health
+285,285,Hihi nĩ ndawa irĩkũ andũ magũraga mũno matuka-inĩ ma ndawa rĩrĩa marĩ arwaru na hihi ũndũ ũyũ nĩ mwega harĩ ũgima mwega wa mwĩrĩ?,kik,health
+286,286,Nĩ irio irikũ atumia arĩa mohete nda mabatiĩ kũrĩa harĩ ũteithio wao wa mwĩrĩ?,kik,health
+287,287,Hihi atumia/ airitu monaga kahinda ka mweri thutha wa ihinda rĩigana atĩa na mahũthagĩra njĩra irũkĩ kũmenyaga atĩ ihinda rĩũ nĩrĩakinya?,kik,health
+288,288,mũndũ abatiĩ kwana kahinda ka mweri kwa ihinda rĩigana atĩa na hihi nakũrĩ mathĩna mũndũ agĩaiga kahinda-inĩ kau?,kik,health
+289,289,Hihi nũkũrĩ mathĩna maumanaga na mĩkiha ya mwĩrĩ na hihi marĩhagwo nĩkĩĩ?,kik,health
+290,290,HIhi ũruithia wa airitu gicigo-inĩ kĩanyu ũtariĩ atĩa?,kik,health
+291,291,Hihi nĩ ndawa irĩkũ andũ manyuaga mũno matarĩ na ũtari kũma kwĩ ndagĩtarĩ rĩrĩa marwara mũrimũ mĩnini na ũndũ no ũrehe thĩna o wothe,kik,health
+292,292,Hihi nĩlkĩĩ gĩtumaga andũ matwarwo mabũrũri ta ma India rĩrĩa marwara mĩrimũ ta ya higo na magaga gũthondekerwo bũrũri witũ nĩkĩĩ?,kik,health
+293,293,Hihi nĩkũrĩ ũtiganu gatagatĩ ka mũrimu wa maciringi na magata na marehagwo nĩkĩĩ?,kik,health
+294,294,Hihi kanca ya njĩra cia ũciari icungagĩrĩrio nĩkĩĩ na ingĩrigitwo atĩa?,kik,health
+295,295,Hihi kanca ya nyũngũ ya mwana ĩrehagwo nĩkĩĩ?,kik,health
+296,296,Hihi thĩna wa kwaga kũmera njuĩrĩ mũtwe kana gũtinĩka njuĩrĩ ũrehagwo nĩkĩĩ?,kik,health
+297,297,Hihi ũnyui wa njohi ũhotomahia ũgima wa mwĩrĩ na njĩra irĩkũ?,kik,health
+298,298,Nĩ maũndũ marĩkũ wagĩrĩire na ũtagĩrĩire gwĩka thutha wa kũheeo mwana?,kik,health
+299,299,Magego ma mũndũ mangĩgaca nĩkĩ? Erethera njĩra cia kũmathambia matige kũgaca.,kik,health
+300,300,Taarĩria njĩra itiganĩte cia kũgĩa mwana na itũmi cia njĩra icio kũhũthĩka.,kik,health
+301,301,ĩĩ hihi nĩ kũrĩ hĩndĩ ndagĩtarĩ angiuga ũritũ wa mũtumia no nginya ũrutwo atakinyĩtie mĩeri kenda? Taarĩria itũmi.,kik,health
+302,302,ĩĩ hihi nĩ kũrĩ hĩndĩ ndagĩtarĩ angiuga ũritũ wa mũtumia no nginya ũrutwo atakinyĩtie mĩeri kenda? Taarĩria itũmi.,kik,health
+303,303,Taarĩria itũmi cia kũũra kwa ũhoti wa maitho kuona makĩria kũrĩ andũ akũrũ?,kik,health
+304,304,Higo irutaga wĩra ũrĩkũ mwĩrĩ-inĩ wa mũndũ?,kik,health
+305,305,Nĩkĩĩ ũgwĩciria gĩtũmaga athuuri aingĩ matigathiĩ thibitarĩ?,kik,health
+306,306,Ciana citwaragwo natharĩ ciarĩkia gũciarwo nĩkĩ?,kik,health
+307,307,Mathĩna ma matũ nĩ ta marĩkũ?,kik,health
+308,308,Nĩ itũmi irĩkũ citũmaga mwana akuĩre nda-inĩ ya mũtumia?,kik,health
+309,309,Hihi mĩrimũ ya njĩra ya mathugumo ĩrigitagwo atĩa?,kik,health
+310,310,Maaĩ mateithagia atĩa mũndũ ũrĩ na thĩna wa kũharwo?,kik,health
+311,311,Taarĩria ũrĩa ũtheru wa ũbatiĩ gwĩkwo nĩguo kũgirĩrĩria nmũrimũ wa kũharwo.,kik,health
+312,312,Maĩ mwĩrĩ-inĩ marĩa tũnyuaga maumaga na njĩra irĩkũ mwĩrĩ-inĩ?,kik,health
+313,313,Mawĩtĩkio ma kĩndũire mahutagia kuonekana na kũrigitwo kwa mũrimũ wa kanca atĩa?,kik,health
+314,314,Taarĩria ũrĩa mũndũ angĩmenya mwana arĩ na rugarĩ mũingĩ mwĩrĩ-inĩ.,kik,health
+315,315,Taaríria mĩthemba ngũrani ya marangi ma mathugumo na kíría yonanagia?,kik,health
+316,316,Nĩ mĩthemba ĩrĩkũ ya ũthundũri wa tekinoronjĩ ĩĩ rũhonge-inĩ rwa ũgima wa mwĩrĩ?,kik,health
+317,317,Bata wa gũtwara gũthũrimwo kwa mwĩrĩ gũtarĩ marĩhi icagi-inĩ nĩ ũrĩkũ?,kik,health
+318,318,Nĩkĩĩ gĩtũmaga mũndũ ahingane maniũrũ na matũ?,kik,health
+319,319,Njinga cia matũ irehagwo nĩkĩĩ?,kik,health
+320,320,Bata wa mwana kũrengwo kĩrĩmĩ nĩ ũrĩkũ?,kik,health
+321,321,Nĩkĩĩ gĩtũmaga mũndũ aigue thiũrũra?,kik,health
+322,322,Nĩkĩĩ kĩngĩtũma ngaĩ irutwo na makĩria harĩ ciana?,kik,health
+323,323,Kũng'orota na kũhihia na kanua kũngĩhutia ũgima wa mwĩrĩ wa mũndũ atĩa?,kik,health
+324,324,Mahũri marutaga wĩra ũrĩkũ mwĩrĩ-inĩ?,kik,health
+325,325,Ũngĩramata atĩa kiro ciaku mwĩrĩ-inĩ citikaingĩhe mũno?,kik,health
+326,326,Nĩ ũgwati ũrĩkũ mũndũ angĩkorwo naguo rĩrĩa nda yake yaneneha mũno na angĩmĩnyihia atĩa?,kik,health
+327,327,Bata wa ciũngano cia mĩrimũ ĩtiganĩte nĩ ũrĩkũ na ĩteithagia andũ na njĩra ĩrĩkũ?,kik,health
+328,328,Nĩ maũndũ marĩkũ matũmaga ngoro ĩhũre na hinya?,kik,health
+329,329,Gũtuurwo nĩ gĩthũri kũrehagwo nĩ kĩĩ?,kik,health
+330,330,Thĩna wa irima rĩa ngoro kaingĩ umaga kũ na ũrehaga mathĩna marĩkũ?,kik,health
+331,331,Mũtumia ataragwo ndakahũthĩre ndawa cia kũrebia rĩrĩa arĩ na nda nĩ kĩ?,kik,health
+332,332,Mĩkiha ya ngoro ĩngĩhingana nĩkĩ?,kik,health
+333,333,Bata wa kũheana motaaro megiĩ mĩrĩre mĩega kũrĩ andũ na makĩria icagi-inĩ nĩ ũrĩkũ?,kik,health
+334,334,Nĩ irio irĩkũ iteithagia mwĩrĩ kũrũa na mĩrimũ mwĩrĩ-inĩ?,kik,health
+335,335,Mũrimũ wa ngoita ũrehagwo nĩ kĩĩ?,kik,health
+336,336,Hihi nĩkĩĩ gĩtũmaga andũ mena kiro nyingĩ magĩe na mathĩna maingĩ ma mwĩrĩ?,kik,health
+337,337,Gũikara thĩ gwa kahinda karaihu hatarĩ kũnogora mwĩrĩ kũrehaga mathĩna marĩkũ?,kik,health
+338,338,ĩĩ hihi nĩ kũrĩ mĩrimũ ĩrwaragwo yumanĩte na bamĩrĩ? Andũ mangĩmenyerera atĩa ngwĩthema kumana nayo?,kik,health
+339,339,Hihi nĩ atĩa andũ mena mĩnyamarĩko ya meciria mangĩteithĩrĩrio?,kik,health
+340,340,Kwĩhinga mahinda kwa mahinda kũngĩteithĩrĩria mwĩrĩ atĩa?,kik,health
+341,341,Hihi mũndũ angĩrutwo kaiga ngio nĩkĩ?,kik,health
+342,342,Bata wa gũthecwo cindano ya tetenasi rĩrĩa wagĩa na kĩronda nĩ ũrĩkũ?,kik,health
+343,343,ĩĩ hihi ndawa cia ciana na andũ agima nĩ imwe na irĩ na ũtiganu o wothe?,kik,health
+344,344,Kwaga kũiga ũtheru ũrĩa wagĩrĩire kũngĩrehe mathĩna marĩkũ?,kik,health
+345,345,Kũimba nda kũrehagwo nĩkĩ na kũngĩrigitwo atĩa?,kik,health
+346,346,Bata wa kũmenyerera kĩni kĩa magego nĩ ũrĩkũ na mũndũ akĩmenyagĩrĩra atĩa?,kik,health
+347,347,Mũrimũ wa Ebola ũrehagwo nĩ kĩ na ndariri ciaguo ihana atĩa?,kik,health
+348,348,Bata wa arigitani gũthima thakame ĩrĩa ĩraheanwo nĩ andũ nĩ ũrĩkũ?,kik,health
+349,349,Nĩ maũndũ marĩkũ mũndũ araheana thakame abatiĩ gũkorwo akinyĩtie ma kĩmwĩrĩ?,kik,health
+350,350,Bata wa kũiga ihumo cia maaĩ na njũĩ cirĩ theru nĩ ũrĩkũ?,kik,health
+351,351,Bata wa kũnyua maaĩ mahinda kwa mahinda harĩ mũthenya nĩ ũrĩkũ harĩ ũgima mwega wa mwĩrĩ?,kik,health
+352,352,Mũndũ ataaragwo ndakarĩe matumbĩ makĩria ya maigana harĩ o mũthenya na makĩria ma kĩenyenji na nĩkĩ?,kik,health
+353,353,Taarĩria ũrĩa kũnyamarĩka kwa meciria kũngũtũma mũndũ arĩe irio nyingĩ gũkĩra gĩthimi?,kik,health
+354,354,Mũnũko wa mũtwe kana njuĩrĩ-inĩ urehagwo nĩkĩĩ na ũngĩrigitwo atĩa?,kik,health
+355,355,Nĩkĩĩ gĩtũmaga mũndũ agĩe iroruha?,kik,health
+356,356,Bata wa gũthiĩ kahinda kanene o mũthenya nĩ ũrĩkũ?,kik,health
+357,357,Kũnyua ndawa cia gũteithĩrĩria mũthuri kuongerera hinya wa ũndũrũme cingĩrehe mathĩna marĩkũ kũrĩ athuuri?,kik,health
+358,358,Mũndũ akoragwo arĩ ũgwati-inĩ ũrĩkũ rĩrĩa aga gũthiĩ thibitarĩ arĩ mũrwaru kana ena ruo rũingĩ?,kik,health
+359,359,Mũndũ agĩaga mahira kĩronda-inĩ nĩkĩĩ?,kik,health
+360,360,Nĩ njĩra irĩkũ ũhũthagĩrwo kũrigita ironda?,kik,health
+361,361,Hihi nĩkĩĩ kĩngĩtũma thakame ndĩgaceere mwĩrĩ-inĩ wothe na njĩra njega na ũndũ ũyũ ũngĩrigitwo na njĩra ĩrĩkũ?,kik,health
+362,362,Kũganda mwĩrĩ kũrehagwo nĩkĩĩ?,kik,health
+363,363,Nĩ mathĩna marĩkũ manyitaga maru na mũthiririmo?,kik,health
+364,364,Hihi nĩkĩĩ gĩtũmaga ndwara cia moko kana magũrũ ciĩrute?,kik,health
+365,365,Nĩkĩĩ gĩtũmaga mũndũ ahehe magũrũ kana ciĩga ingĩ cia mwĩrĩ ona kũrĩ na ũrugarĩ?,kik,health
+366,366,Hihi andũ mena mũrimũ wa cukari maimbaga magũrũ nĩkĩĩ?,kik,health
+367,367,Andũ arĩa mena mũrimũ wa cukari mabatiĩ kũrĩa irio cia mĩthemba ĩrĩkũ?,kik,health
+368,368,Mũrimũ wa cukari ũcũngagĩrĩrio nĩkĩĩ na urehaga mathĩna marĩkũ mwĩrĩ-inĩ,kik,health
