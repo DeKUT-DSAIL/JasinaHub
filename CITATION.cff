@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "JasinaHub: A Web-Based Platform for Speech and Text Data Collection in Low-Resource African Languages"
+message: "If you use this software, please cite it using the metadata below. A companion manuscript describing JasinaHub is currently under review."
+type: software
+authors:
+  - family-names: Mandara
+    given-names: Braxton
+    affiliation: "Centre for Data Science and Artificial Intelligence (DSAIL), Dedan Kimathi University of Technology"
+    email: braxton.mandara@dkut.ac.ke
+  - family-names: Kariuki
+    given-names: Mary
+    affiliation: "Centre for Data Science and Artificial Intelligence (DSAIL), Dedan Kimathi University of Technology"
+  - family-names: wa Maina
+    given-names: Ciira
+    affiliation: "Centre for Data Science and Artificial Intelligence (DSAIL), Dedan Kimathi University of Technology"
+repository-code: "https://github.com/DeKUT-DSAIL/Jasinahub"
+url: "https://jasinahub.vercel.app"
+license: MIT
+version: "1.0.1"
+date-released: "2026-12-22"
+keywords:
+  - speech corpus
+  - low-resource languages
+  - automatic speech recognition
+  - Kikuyu
+  - progressive web application
