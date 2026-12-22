@@ -391,7 +391,7 @@ export function AdminResponsesTab({
       (statusFilter === 'migration_pending'
         ? effectiveStatus === 'accepted' &&
           (!response.audio_file_url ||
-            !response.audio_file_url.includes('supabase.co/storage'))
+            response.audio_file_url.includes('drive.google.com'))
         : effectiveStatus === statusFilter);
 
     return matchesStatus;

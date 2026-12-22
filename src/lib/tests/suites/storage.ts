@@ -35,15 +35,18 @@ export const storageSuite: TestSuite = {
           .from('voice_responses')
           .select('audio_file_url')
           .eq('status', 'accepted')
-          .ilike('audio_file_url', '%supabase.co/storage%')
+          .not('audio_file_url', 'is', null)
+          .not('audio_file_url', 'ilike', '%drive.google.com%')
           .limit(1)
           .maybeSingle();
+
         if (error) throw error;
         if (!data?.audio_file_url) {
           return {
-            details: { skipped: 'no accepted Supabase-hosted recording found' },
+            details: { skipped: 'no accepted direct-storage recording found' },
           };
         }
+
         const res = await fetch(data.audio_file_url, { method: 'HEAD' });
         assert(res.ok, `HEAD ${res.status}`);
         return { details: { status: res.status, url: data.audio_file_url } };

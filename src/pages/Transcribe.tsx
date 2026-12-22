@@ -56,7 +56,9 @@ interface TranscriptionRecording {
 
 // --- Get playback URL ---
 function getPlaybackUrl(url: string): string {
-  if (url.includes('supabase.co/storage')) return url;
+  // If it's not an unplayable legacy Google Drive URL, play it directly
+  if (!url.includes('drive.google.com')) return url;
+
   const patterns = [
     /\/file\/d\/([a-zA-Z0-9_-]+)/,
     /id=([a-zA-Z0-9_-]+)/,
