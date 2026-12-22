@@ -1,3 +1,12 @@
+-- 20250911 created an earlier profiles/content schema and signup trigger.
+-- Drop those objects so this migration can recreate the current shape on a fresh database.
+DROP TRIGGER IF EXISTS on_auth_user_created ON auth.users;
+DROP TABLE IF EXISTS public.user_progress CASCADE;
+DROP TABLE IF EXISTS public.voice_responses CASCADE;
+DROP TABLE IF EXISTS public.questions CASCADE;
+DROP TABLE IF EXISTS public.categories CASCADE;
+DROP TABLE IF EXISTS public.profiles CASCADE;
+
 -- Create profiles table to store user information
 CREATE TABLE public.profiles (
   id UUID NOT NULL PRIMARY KEY,

@@ -141,13 +141,28 @@ The one-click setup script is fully idempotent and provisions the complete backe
 
 </details>
 
+### Database Tests (RLS & Claim Locking)
+
+The repository includes pgTAP database tests in `supabase/tests/rls_and_claim.sql` covering:
+
+- Row-Level Security (RLS) isolation on `voice_responses`
+- Privilege-escalation protection on `user_roles`
+- Transcriber approval gating on `claim_random_transcription()`
+- Exclusive expiring lock assignment across approved transcribers (including non-`supabase.co` storage URLs)
+
+Run them locally against your Supabase Docker instance (also executed automatically in CI):
+
+````bash
+supabase db reset
+supabase test db
+
 ### 4. Configure Environment
 
 Copy the example environment file:
 
 ```bash
 cp .env.example .env
-```
+````
 
 Retrieve your **Project URL** and **anon/public key** from your Supabase Dashboard (**Project Settings → API**), and add them to `.env`:
 

@@ -1,3 +1,8 @@
+-- 20250911 already created these storage policies.
+DROP POLICY IF EXISTS "Users can upload their own voice recordings" ON storage.objects;
+DROP POLICY IF EXISTS "Users can view their own voice recordings" ON storage.objects;
+DROP POLICY IF EXISTS "Users can update their own voice recordings" ON storage.objects;
+
 -- Allow authenticated users to insert their own voice recordings
 CREATE POLICY "Users can upload their own voice recordings"
 ON storage.objects
