@@ -6,7 +6,6 @@ import {
   Play,
   Pause,
   Trash2,
-  Check,
   RefreshCw,
   Send,
   Clock,
@@ -16,6 +15,7 @@ import { toast } from '@/hooks/use-toast';
 import { AudioWaveform } from './AudioWaveform';
 import { useHapticFeedback } from '@/hooks/useHapticFeedback';
 import { Badge } from '@/components/ui/badge';
+import { getSupportedAudioMimeType } from '@/utils/audioMime';
 
 interface VoiceRecorderProps {
   onRecordingComplete: (audioBlob: Blob, durationSeconds: number) => void;
@@ -44,8 +44,6 @@ export const VoiceRecorder = ({
 
   const haptic = useHapticFeedback();
 
-  // --- Actions ---
-
   const startRecording = async () => {
     try {
       haptic.mediumTap();
@@ -54,7 +52,13 @@ export const VoiceRecorder = ({
       });
       setAudioStream(stream);
 
-      const mediaRecorder = new MediaRecorder(stream);
+      // Negotiate best supported container/codec
+      const preferredMime = getSupportedAudioMimeType();
+      const options: MediaRecorderOptions = preferredMime
+        ? { mimeType: preferredMime }
+        : {};
+
+      const mediaRecorder = new MediaRecorder(stream, options);
       mediaRecorderRef.current = mediaRecorder;
       chunksRef.current = [];
 
@@ -63,11 +67,17 @@ export const VoiceRecorder = ({
       };
 
       mediaRecorder.onstop = () => {
-        const blob = new Blob(chunksRef.current, { type: 'audio/webm' });
+        // Read runtime negotiated MIME type
+        const resolvedMime =
+          mediaRecorder.mimeType ||
+          chunksRef.current[0]?.type ||
+          preferredMime ||
+          'audio/webm';
+        const blob = new Blob(chunksRef.current, { type: resolvedMime });
         setRecordedBlob(blob);
         setRecorderState('review');
 
-        // Cleanup stream tracks to stop the "red dot" in browser tab
+        // Cleanup stream tracks
         stream.getTracks().forEach((track) => track.stop());
         setAudioStream(null);
       };
@@ -155,19 +165,12 @@ export const VoiceRecorder = ({
     }
   };
 
-  // Cleanup timer on unmount
   useEffect(() => {
     return () => {
       if (timerRef.current) clearInterval(timerRef.current);
-    };
-  }, []);
-
-  // Cleanup active audio stream on change or unmount
-  useEffect(() => {
-    return () => {
       if (audioStream) audioStream.getTracks().forEach((t) => t.stop());
     };
-  }, [audioStream]);
+  }, []);
 
   const formatTime = (seconds: number) => {
     const mins = Math.floor(seconds / 60);
@@ -175,7 +178,6 @@ export const VoiceRecorder = ({
     return `${mins}:${secs.toString().padStart(2, '0')}`;
   };
 
-  // Calculate if we're approaching the time limit (last 10 seconds)
   const isApproachingLimit =
     recordingTime >= 20 && recorderState === 'recording';
   const isNearLimit = recordingTime >= 25 && recorderState === 'recording';
@@ -186,7 +188,7 @@ export const VoiceRecorder = ({
       role="region"
       aria-label="Voice recorder"
     >
-      {/* Time Limit Badge - Shown in idle state */}
+      {/* Time Limit Badge */}
       {recorderState === 'idle' && (
         <div className="flex justify-center mb-4 motion-safe:animate-fade-in">
           <Badge
@@ -233,7 +235,7 @@ export const VoiceRecorder = ({
           </div>
         )}
 
-        {/* Floating Timer Overlay during recording - Enhanced with warning states */}
+        {/* Floating Timer Overlay */}
         {(recorderState === 'recording' || recorderState === 'paused') && (
           <div
             className={`absolute top-2 right-4 backdrop-blur px-3 py-1 rounded-full text-xs font-mono font-bold border transition-all duration-300 ${
@@ -255,7 +257,7 @@ export const VoiceRecorder = ({
         )}
       </div>
 
-      {/* 2. Controls Area (Grid Layout for stability) */}
+      {/* 2. Controls Area */}
       <div
         className="flex items-center justify-center gap-4 transition-all"
         role="group"

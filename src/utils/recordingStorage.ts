@@ -3,6 +3,7 @@ interface SavedRecording {
   audioData: string; // base64
   timestamp: number;
   duration: number;
+  mimeType?: string;
   metadata: {
     userName: string;
     questionText: string;
@@ -19,7 +20,6 @@ const blobToBase64 = (blob: Blob): Promise<string> => {
     const reader = new FileReader();
     reader.onloadend = () => {
       const base64 = reader.result as string;
-      // Remove data URL prefix
       const base64Data = base64.split(',')[1];
       resolve(base64Data);
     };
@@ -28,7 +28,7 @@ const blobToBase64 = (blob: Blob): Promise<string> => {
   });
 };
 
-// Convert base64 to Blob
+// Convert base64 to Blob with preserved MIME type
 const base64ToBlob = (
   base64: string,
   mimeType: string = 'audio/webm'
@@ -42,7 +42,6 @@ const base64ToBlob = (
   return new Blob([byteArray], { type: mimeType });
 };
 
-// Get all saved recordings
 const getAllRecordings = (): Record<string, SavedRecording> => {
   try {
     const data = localStorage.getItem(STORAGE_KEY);
@@ -53,13 +52,11 @@ const getAllRecordings = (): Record<string, SavedRecording> => {
   }
 };
 
-// Save all recordings
 const saveAllRecordings = (
   recordings: Record<string, SavedRecording>
 ): boolean => {
   try {
     const data = JSON.stringify(recordings);
-    // Check if we're approaching localStorage limit
     if (data.length > 9 * 1024 * 1024) {
       // 9MB limit
       console.warn('Approaching localStorage limit');
@@ -73,7 +70,6 @@ const saveAllRecordings = (
   }
 };
 
-// Save recording locally
 export const saveRecordingLocally = async (
   questionId: string,
   audioBlob: Blob,
@@ -81,7 +77,6 @@ export const saveRecordingLocally = async (
   metadata: { userName: string; questionText: string }
 ): Promise<boolean> => {
   try {
-    // Check blob size
     if (audioBlob.size > MAX_RECORDING_SIZE) {
       console.warn('Recording too large to save locally');
       return false;
@@ -95,6 +90,7 @@ export const saveRecordingLocally = async (
       audioData,
       timestamp: Date.now(),
       duration,
+      mimeType: audioBlob.type || 'audio/webm',
       metadata,
     };
 
@@ -105,7 +101,6 @@ export const saveRecordingLocally = async (
   }
 };
 
-// Get specific recording
 export const getLocalRecording = (
   questionId: string
 ): { blob: Blob; duration: number } | null => {
@@ -115,7 +110,10 @@ export const getLocalRecording = (
 
     if (!recording) return null;
 
-    const blob = base64ToBlob(recording.audioData);
+    const blob = base64ToBlob(
+      recording.audioData,
+      recording.mimeType || 'audio/webm'
+    );
     return { blob, duration: recording.duration };
   } catch (error) {
     console.error('Error retrieving recording:', error);
@@ -123,7 +121,6 @@ export const getLocalRecording = (
   }
 };
 
-// Clear specific recording
 export const clearLocalRecording = (questionId: string): boolean => {
   try {
     const recordings = getAllRecordings();
@@ -135,13 +132,11 @@ export const clearLocalRecording = (questionId: string): boolean => {
   }
 };
 
-// Get all pending recordings
 export const getAllPendingRecordings = (): SavedRecording[] => {
   const recordings = getAllRecordings();
   return Object.values(recordings);
 };
 
-// Clear old recordings
 export const clearOldRecordings = (): number => {
   try {
     const recordings = getAllRecordings();
@@ -167,7 +162,6 @@ export const clearOldRecordings = (): number => {
   }
 };
 
-// Get storage usage info
 export const getStorageInfo = (): {
   used: number;
   total: number;
@@ -178,7 +172,7 @@ export const getStorageInfo = (): {
     const data = JSON.stringify(recordings);
     return {
       used: data.length,
-      total: 10 * 1024 * 1024, // ~10MB typical localStorage limit
+      total: 10 * 1024 * 1024,
       recordings: Object.keys(recordings).length,
     };
   } catch (error) {
