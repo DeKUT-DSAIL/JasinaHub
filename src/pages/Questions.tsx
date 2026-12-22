@@ -1,6 +1,5 @@
 import { useState, useEffect, useCallback } from 'react';
 import { Button } from '@/components/ui/button';
-import { Card, CardContent } from '@/components/ui/card';
 import { MinimalRecorder } from '@/components/VoiceRecording/MinimalRecorder';
 import {
   ArrowLeft,
@@ -14,7 +13,6 @@ import {
   Loader2,
   LogOut,
   RefreshCw,
-  FileCheck2,
 } from 'lucide-react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { supabase } from '@/integrations/supabase/client';
@@ -33,7 +31,6 @@ import { usePullToRefresh } from '@/hooks/usePullToRefresh';
 import { PullToRefreshIndicator } from '@/components/ui/PullToRefreshIndicator';
 import { OfflineIndicator } from '@/components/ui/OfflineIndicator';
 import { SkipConfirmationDialog } from '@/components/ui/SkipConfirmationDialog';
-import { shouldShowSkipConfirmation } from '@/lib/skipConfirmation';
 import { SkipToContent } from '@/components/ui/SkipToContent';
 import { QuestionProgressDots } from '@/components/Questions/QuestionProgressDots';
 import {
@@ -52,6 +49,14 @@ interface Question {
   category_id: string;
   order_index: number;
 }
+
+const shouldShowSkipConfirmation = (): boolean => {
+  try {
+    return localStorage.getItem('skip_confirmation_disabled') !== 'true';
+  } catch {
+    return true;
+  }
+};
 
 export default function Questions() {
   const navigate = useNavigate();
@@ -81,7 +86,7 @@ export default function Questions() {
   );
   const [isUploading, setIsUploading] = useState(false);
 
-  // Phase 3 improvements state
+  // Recovery and feedback state
   const [showConfetti, setShowConfetti] = useState(false);
   const [pendingRecordings, setPendingRecordings] = useState<any[]>([]);
   const [showRecoveryDialog, setShowRecoveryDialog] = useState(false);
@@ -99,10 +104,10 @@ export default function Questions() {
   // Mobile experience hooks
   const haptic = useHapticFeedback();
 
-  // Fetch DB consent content on mount (used in the consent dialog)
+  // Fetch DB consent content on mount
   useEffect(() => {
     supabase
-      .from('site_content')
+      .from('site_content' as any)
       .select('title, content_md')
       .eq('key', 'consent_form')
       .maybeSingle()
@@ -204,7 +209,7 @@ export default function Questions() {
           }
         }
 
-        // 3. Ultimate in-memory fallback starter questions
+        // 3. Fallback starter prompts if DB is empty
         if (questionsData.length === 0) {
           questionsData = [
             {
@@ -225,7 +230,7 @@ export default function Questions() {
           ];
         }
 
-        // 4. Fetch unique user counts per question (retirement cap < 3)
+        // 4. Fetch unique user counts per question (retirement threshold: 3 unique responses)
         const questionUserCounts = new Map<string, number>();
         try {
           const { data: countsData } = await supabase.rpc(
@@ -251,7 +256,6 @@ export default function Questions() {
           return count < 3;
         });
 
-        // Maintain questions even if retired so the screen is never blank
         const candidatePool =
           availableQuestions.length > 0 ? availableQuestions : questionsData;
 
@@ -274,7 +278,6 @@ export default function Questions() {
           (q: Question) => !submittedQuestionIds.has(q.id)
         );
 
-        // If user answered all questions in this category, keep candidatePool so they can re-record / review
         const finalQuestions =
           unansweredQuestions.length > 0 ? unansweredQuestions : candidatePool;
 
@@ -325,7 +328,7 @@ export default function Questions() {
     enabled: !isUploading,
   });
 
-  // Load user profile and initial data
+  // Load user profile and initial session data
   useEffect(() => {
     const initializeData = async () => {
       try {
@@ -400,7 +403,6 @@ export default function Questions() {
     initializeData();
   }, [navigate, rawCategoryParam, resolveCategory, fetchQuestions]);
 
-  // Strictly bound question index
   const safeQuestionIndex =
     questions.length > 0
       ? Math.min(Math.max(0, currentQuestionIndex), questions.length - 1)
@@ -435,7 +437,7 @@ export default function Questions() {
     enabled: !isUploading,
   });
 
-  // Check for pending recordings on mount
+  // Check for pending local recordings on mount for recovery
   useEffect(() => {
     const checkPendingRecordings = async () => {
       clearOldRecordings();
@@ -494,6 +496,7 @@ export default function Questions() {
     const userName = userProfile
       ? `${userProfile.first_name} ${userProfile.last_name}`
       : 'Volunteer';
+
     const saved = await saveRecordingLocally(
       currentQuestion.id,
       audioBlob,
@@ -517,28 +520,37 @@ export default function Questions() {
         [currentQuestion.id]: audioBlob,
       }));
 
-      // Upload to Supabase Storage in 'voice-recordings' bucket
-      // Storage path convention: <user_id>/<question_id>_<timestamp>.webm
-      const filePath = `${user.id}/${currentQuestion.id}_${Date.now()}.webm`;
+      // Determine correct MIME type and file extension dynamically
+      const mimeType = audioBlob.type || 'audio/webm';
+      const fileExt = mimeType.includes('mp4')
+        ? 'mp4'
+        : mimeType.includes('ogg')
+          ? 'ogg'
+          : mimeType.includes('wav')
+            ? 'wav'
+            : 'webm';
+
+      // Storage path convention: <user_id>/<question_id>_<timestamp>.<ext>
+      const filePath = `${user.id}/${currentQuestion.id}_${Date.now()}.${fileExt}`;
 
       const { error: uploadError } = await supabase.storage
         .from('voice-recordings')
         .upload(filePath, audioBlob, {
-          contentType: 'audio/webm',
+          contentType: mimeType,
           upsert: true,
         });
 
       if (uploadError) {
-        console.error('Supabase Storage upload error:', uploadError);
+        console.error('Storage upload error:', uploadError);
         throw new Error(`Upload failed: ${uploadError.message}`);
       }
 
-      // Obtain the public URL for playback and transcription
+      // Obtain public URL
       const {
         data: { publicUrl },
       } = supabase.storage.from('voice-recordings').getPublicUrl(filePath);
 
-      // Save recording record into public.voice_responses
+      // Save record into public.voice_responses (capped at 30 seconds)
       const cappedDuration = Math.min(durationSeconds, 30);
       const { error: dbError } = await supabase.from('voice_responses').insert({
         user_id: user.id,
@@ -569,7 +581,6 @@ export default function Questions() {
         description: 'Moving to next question...',
       });
 
-      // Auto advance after 1.2s
       setTimeout(() => {
         handleNext();
       }, 1200);
@@ -802,7 +813,6 @@ export default function Questions() {
       {/* HEADER */}
       <header className="bg-white/90 backdrop-blur-md sticky top-0 z-30 border-b border-slate-200 px-4 py-3 shadow-sm">
         <div className="max-w-4xl mx-auto flex items-center justify-between">
-          {/* Dashboard (Left) */}
           <button
             onClick={() => navigate('/dashboard')}
             className="flex items-center gap-2 text-slate-600 hover:text-slate-900 transition-colors px-2 py-1 rounded-lg hover:bg-slate-100"
@@ -813,7 +823,6 @@ export default function Questions() {
             <span className="text-sm font-semibold">Dashboard</span>
           </button>
 
-          {/* Progress (Center) */}
           <div className="flex flex-col items-center">
             <span className="text-[10px] font-semibold text-slate-400 uppercase tracking-wider">
               Question
@@ -829,7 +838,6 @@ export default function Questions() {
             </div>
           </div>
 
-          {/* Logout (Right) */}
           <button
             onClick={async () => {
               await supabase.auth.signOut();
@@ -842,7 +850,6 @@ export default function Questions() {
           </button>
         </div>
 
-        {/* Progress bar */}
         <div className="absolute bottom-0 left-0 w-full h-1 bg-slate-100">
           <div
             className="h-full bg-primary transition-all duration-500 ease-out"
@@ -858,7 +865,6 @@ export default function Questions() {
         className="flex-1 flex flex-col items-center justify-start py-4 px-3 sm:py-6 sm:px-4 w-full max-w-2xl mx-auto focus:outline-none z-10"
         aria-label={`Question ${safeQuestionIndex + 1} of ${questions.length}`}
       >
-        {/* Consent Banner if not yet consented */}
         {!hasConsented && (
           <div className="w-full mb-4 bg-gradient-to-r from-blue-500/10 via-primary/10 to-indigo-500/10 border border-blue-200 dark:border-blue-900 p-4 rounded-2xl flex flex-col sm:flex-row items-center justify-between gap-3 shadow-sm animate-in fade-in slide-in-from-top-2">
             <div className="flex items-center gap-3">
@@ -902,7 +908,6 @@ export default function Questions() {
           {/* Question Card */}
           <div className="bg-white rounded-2xl sm:rounded-3xl shadow-md border border-slate-100 overflow-hidden">
             <div className="p-5 sm:p-7 space-y-5">
-              {/* Question Badge + Text */}
               <div className="space-y-3 text-center">
                 <div className="flex items-center justify-center gap-2">
                   <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-100 text-slate-600 text-[10px] sm:text-xs font-bold tracking-wider uppercase border border-slate-200">
@@ -919,7 +924,6 @@ export default function Questions() {
                 </h1>
               </div>
 
-              {/* Image Section */}
               {currentQuestion.image_url && (
                 <div className="w-full flex flex-col items-center">
                   <div className="p-2 bg-slate-50 border border-slate-100 rounded-2xl shadow-inner max-w-md w-full flex justify-center">
@@ -937,7 +941,7 @@ export default function Questions() {
                 </div>
               )}
 
-              {/* Recorder Section */}
+              {/* Recorder */}
               <div className="pt-2">
                 <div className="bg-slate-50 rounded-2xl p-4 border border-slate-100">
                   <MinimalRecorder
@@ -958,12 +962,11 @@ export default function Questions() {
                   )}
                 </div>
 
-                {/* Upload Status Feedback */}
                 <div className="h-7 flex items-center justify-center mt-2.5">
                   {isUploading && (
                     <span className="flex items-center gap-1.5 text-xs font-semibold text-blue-600 bg-blue-50 px-3 py-1 rounded-full animate-pulse">
                       <Loader2 className="w-3.5 h-3.5 animate-spin" /> Saving to
-                      Supabase storage...
+                      storage...
                     </span>
                   )}
                   {localSaveStatus === 'saved' && !isUploading && (
@@ -976,7 +979,6 @@ export default function Questions() {
             </div>
           </div>
 
-          {/* Question Progress Dots */}
           <QuestionProgressDots
             total={questions.length}
             current={safeQuestionIndex}
@@ -992,7 +994,6 @@ export default function Questions() {
             className="py-3"
           />
 
-          {/* Skip Button */}
           <div className="flex justify-center w-full pt-2">
             <Button
               onClick={handleSkip}
@@ -1030,12 +1031,10 @@ export default function Questions() {
 
           <div className="p-6 space-y-5">
             {dbConsentContent ? (
-              /* DB content: render preserving line breaks */
               <div className="text-slate-700 text-sm leading-relaxed whitespace-pre-wrap">
                 {dbConsentContent.content_md}
               </div>
             ) : (
-              /* Hardcoded fallback */
               <>
                 <p className="text-slate-700 leading-relaxed text-sm">
                   You are invited to participate in a data collection exercise
